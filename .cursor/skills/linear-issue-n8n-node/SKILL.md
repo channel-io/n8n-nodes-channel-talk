@@ -31,7 +31,7 @@ Turn a Linear issue URL into a new n8n node task by:
      - `git checkout -b <ISSUE_KEY> origin/main`
 
 2. **Find the API spec in the swagger file:**
-   - Use `ref/channel-swagger.json` to locate the endpoint that matches the API title.
+   - Use `ref/channel-openapi.ko.yaml` to locate the endpoint that matches the API title.
 
 3. **Create the n8n node:**
    - Use the swagger spec as the source of truth for parameters, method, and path.
